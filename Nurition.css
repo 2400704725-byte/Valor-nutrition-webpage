@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    line-height: 1.5;
+    margin: none;
+
+
+
+}
+
+nav {
+    display: flex;
+    background-color: #096532;
+
+}
+
+nav .col-1 {
+    width: 40%;
+    color: white;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+}
+
+nav .col-2 {
+    width: 60%;
+
+}
+
+.website-name {
+    display: inline-block;
+    color: white;
+}
+
+.logo {
+    width: 50px;
+}
+
+.col-2 a {
+    font-size: larger;
+    color: white;
+    text-decoration: none;
+}
+
+.col-2 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.Nutrition-tips {
+    align-items: center;
+    padding-left: 70px;
+    padding-right: 70px;
+
+
+
+
+}
+
+.tip {
+    background-color: ghostwhite;
+    box-shadow: 0px 4px 6px rgba(155, 149, 149, 0.1);
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #096532;
+}
+
+.tip h3 {
+    font-size: 30px;
+    color: #096532;
+}
+
+.tip p {
+    font-size: 20px;
+
+}
+
+.main-view h1 {
+    text-align: center;
+    padding-bottom: 5px;
+    color: #096532;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    background-color: #096532;
+    padding-top: 5px;
+}
+
+/* Medium Screens (≤ 1024px) */
+@media (max-width: 1024px) {
+    .website-name {
+        font-size: 1.3rem;
+    }
+
+    .col-2 a {
+        font-size: medium;
+    }
+
+    .main-view h1 {
+        font-size: 1.8rem;
+    }
+
+    .Nutrition-tips {
+        padding: 30px 50px;
+    }
+
+    .tip h3 {
+        font-size: 24px;
+    }
+
+    .tip p {
+        font-size: 17px;
+    }
+}
+
+/* Tablets (≤ 768px) */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: center;
+    }
+
+    nav .col-1 {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        margin-bottom: 10px;
+    }
+
+    nav .col-2 {
+        width: 100%;
+
+    }
+
+    .logo {
+        width: 45px;
+        height: 45px;
+    }
+
+    .website-name {
+        font-size: 1.2rem;
+    }
+
+    .main-view h1 {
+        font-size: 1.6rem;
+        padding: 20px;
+    }
+
+    .Nutrition-tips {
+        padding: 20px 30px;
+    }
+
+    .tip {
+        padding: 15px;
+    }
+
+    .tip h3 {
+        font-size: 22px;
+    }
+
+    .tip p {
+        font-size: 16px;
+    }
+}
+
+/* Small Phones (≤ 600px) */
+@media (max-width: 600px) {
+    nav {
+        padding: 10px;
+    }
+
+    .website-name {
+        font-size: 1rem;
+    }
+
+    .col-2 a {
+        font-size: small;
+    }
+
+    .main-view h1 {
+        font-size: 1.4rem;
+    }
+
+    .Nutrition-tips {
+        padding: 15px;
+    }
+
+    .tip {
+        padding: 12px;
+        border-left-width: 4px;
+    }
+
+    .tip h3 {
+        font-size: 20px;
+    }
+
+    .tip p {
+        font-size: 15px;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}
+
+/* Extra Small Phones (≤ 480px) */
+@media (max-width: 480px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .col-1 {
+        flex-direction: column;
+    }
+
+    .logo {
+        width: 40px;
+        height: 40px;
+        margin: 5px 0;
+    }
+
+    .website-name {
+        font-size: 0.9rem;
+    }
+
+
+    .col-2 a {
+        font-size: small;
+    }
+
+    .main-view h1 {
+        font-size: 1.2rem;
+    }
+
+    .tip {
+        padding: 10px;
+    }
+
+    .tip h3 {
+        font-size: 18px;
+    }
+
+    .tip p {
+        font-size: 14px;
+    }
+
+    footer {
+        font-size: 11px;
+    }
+}

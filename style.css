@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    line-height: 1.5;
+}
+
+nav {
+    display: flex;
+    background-color: #096532;
+}
+
+nav .col-1 {
+    width: 40%;
+    color: white;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+}
+
+nav .col-2 {
+    width: 60%;
+
+}
+
+.website-name {
+    display: inline-block;
+    color: white;
+}
+
+.logo {
+    width: 50px;
+}
+
+.col-2 a {
+    font-size: larger;
+}
+
+.col-2 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.main-view {
+    border: 1px solid white;
+    height: 100vh;
+    background-image: url(images/home\ image2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    font-size: 35px;
+    border: none;
+    text-shadow: black 3px 3px 5px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    background-color: #096532;
+    color: white;
+}
+
+.col-2 a {
+    color: white;
+    text-decoration: none;
+}
+
+/* apply css from the smallest screen size to the maximum width of 900px*/
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav .col-1 {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        margin-bottom: 10px;
+    }
+
+    nav .col-2 {
+        width: 100%;
+
+    }
+
+
+    .main-view {
+        font-size: 26px;
+    }
+}
+
+/* Mobile phones (≤ 600px) */
+@media (max-width: 600px) {
+    .website-name {
+        font-size: 1rem;
+    }
+
+
+    .col-2 a {
+        font-size: small;
+    }
+
+    .main-view {
+        font-size: 22px;
+    }
+}
+
+/* Extra small phones (≤ 480px) */
+@media (max-width: 480px) {
+    nav {
+        padding: 10px;
+    }
+
+
+    .col-1 {
+        flex-direction: column;
+    }
+
+    .logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .main-view {
+        font-size: 18px;
+        padding: 10px;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}
